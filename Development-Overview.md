@@ -18,7 +18,7 @@ https://techbase.kde.org/Kirigami
 
 ## (probably) Supported Platforms
 - Linux Desktop (x11 and wayland)
-- Jolla / Sailfish OS
+- Sailfish OS (Jolla)
 - Plasma Mobile
 - Android
 - iOS (when Qt supports it)
