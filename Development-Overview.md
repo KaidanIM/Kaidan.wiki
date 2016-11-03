@@ -1,4 +1,4 @@
-Here will be explained how and with which libraries Kaiwa should be developed. If you have any suggestions, please open an issue.
+Here will be explained how and with which libraries Kaidan should be developed. If you have any suggestions, please open an issue.
 
 ## Back-End
 The technical part should be made in C++ with the XMPP library Swiften (3.0, later 4.0) (Swift is the client, Swiften is the library). It is well maintained, because they have hired someone. So I see here the best chances for the future.
