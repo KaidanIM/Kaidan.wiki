@@ -8,7 +8,7 @@ https://github.com/swift/swift
 http://swift.im/swiften.html
 
 ## GUI
-The GUI should be written in Qt Quick (QML), Qt Quick Controls (soon Qt Quick Controls 2) and Kirigami.
+The GUI should be written in Qt Quick (QML), Qt Quick Controls 2 and Kirigami 2.
 Kirigami should be used for the most of elements, but simple things like buttons should be made with Qt Quick Controls.
 
 #### Links
@@ -16,11 +16,11 @@ http://wiki.qt.io/Category:Developing_with_Qt::Qt_Quick
 http://doc.qt.io/qt-5/qtquickcontrols-index.html
 https://techbase.kde.org/Kirigami
 
-## (probably) Supported Platforms
-- Linux Desktop (x11 and wayland)
-- Sailfish OS (Jolla)
-- Plasma Mobile
-- Android
-- iOS (when Qt supports it)
+## Supported Platforms (in the future)
+- Linux Desktop (X11 and wayland) ✔️
 - OS X
 - Windows
+- Android
+- Sailfish OS
+- Plasma Mobile (✔️)
+- iOS
