@@ -1,8 +1,10 @@
-## Supported Platforms (in the future)
+## Currently working
 - Linux Desktop (X11 and wayland) ✔️
+- Plasma Mobile (✔️)
+
+## Planned
+- Android
+- iOS
 - OS X
 - Windows
-- Android
 - Sailfish OS
-- Plasma Mobile (✔️)
-- iOS
