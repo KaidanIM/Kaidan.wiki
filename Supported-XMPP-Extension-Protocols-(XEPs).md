@@ -5,7 +5,7 @@
 | [XEP-0054](https://xmpp.org/extensions/xep-0054.html): vcard-temp                   | Only used for avatars |
 | [XEP-0091](https://xmpp.org/extensions/xep-0091.html): Legacy Delayed Delivery      | Read-only |
 | [XEP-0153](https://xmpp.org/extensions/xep-0153.html): vCard-Based Avatars          | |
-| [XEP-0184](https://xmpp.org/extensions/xep-0184.html): Message Delivery Receipts    | currently not displayed |
+| [XEP-0184](https://xmpp.org/extensions/xep-0184.html): Message Delivery Receipts    | |
 | [XEP-0199](https://xmpp.org/extensions/xep-0199.html): Ping                         | |
 | [XEP-0203](https://xmpp.org/extensions/xep-0203.html): Delayed Delivery             | |
 | [XEP-0280](https://xmpp.org/extensions/xep-0280.html): Message Carbons              | |
