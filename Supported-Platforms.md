@@ -3,7 +3,7 @@
 - Plasma Mobile (✔️)
 
 ## Planned
-- Android
+- Android (in near future; work in progress)
 - iOS
 - OS X
 - Windows
