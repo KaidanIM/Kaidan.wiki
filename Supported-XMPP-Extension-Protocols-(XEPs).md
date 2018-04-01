@@ -10,6 +10,7 @@
 | [XEP-0199](https://xmpp.org/extensions/xep-0199.html): Ping                         | v2.0 | |
 | [XEP-0203](https://xmpp.org/extensions/xep-0203.html): Delayed Delivery             | v0.1 | |
 | [XEP-0280](https://xmpp.org/extensions/xep-0280.html): Message Carbons              | v0.8 | |
+| [XEP-0352](https://xmpp.org/extensions/xep-0352.html): Client State Indication      | v0.2 | |
 
 ### XMPP Core RFCs
 Kaidan supports these RFCs:
